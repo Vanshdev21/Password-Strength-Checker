@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="card">
+            <div class="card-hero"></div>
+            <div class="card-body">
+                <h1>Password Strength Checker</h1>
+                <p>Beautiful UI built with HTML and CSS. Enter a password to preview strength.</p>
+
+                <div class="input-group">
+                    <label for="password">Your password</label>
+                    <input type="password" id="password" placeholder="Enter your password" autocomplete="off">
+                </div>
+
+                <div class="strength-panel">
+                    <div class="strength-meta">
+                        <span class="strength-label">Strength</span>
+                        <span class="strength-value">Start typing</span>
+                    </div>
+                    <div class="strength-track">
+                        <div class="strength-fill"></div>
+                    </div>
+                </div>
+
+                <div class="rules">
+                    <span>Strong passwords include:</span>
+                    <ul>
+                        <li>8 or more characters</li>
+                        <li>Uppercase and lowercase letters</li>
+                        <li>Numbers</li>
+                        <li>Special symbols</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
